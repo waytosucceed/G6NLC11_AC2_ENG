@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": 1,
+    "question": "Which of the following is an adjective?",
+    "options": ["Quickly", "Loudly", "Expensive", "Carefully"],
+    "correct": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the adverb in this sentence:<br> \"He sang the song beautifully.\"",
+    "options": ["He", "sang", "song", "beautifully"],
+    "correct": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of these words is an adjective?",
+    "options": ["Sometimes", "Rarely", "Exceptional", "Gently"],
+    "correct": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank with an adverb:<br> She _____ walked home.",
+    "options": ["tired", "slowly", "long", "street"],
+    "correct": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which of the following is an adverb?",
+    "options": ["Delicious", "Quickly", "Bright", "Tall"],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank with an adverb:<br> The athlete trained _____ for the upcoming competition.",
+    "options": ["hard", "diligently", "strong", "muscular"],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Which word in the following sentence is an adverb?<br> \"The drowsy cat lazily stretched on the comfortable couch.\"",
+    "options": ["drowsy", "lazily", "comfortable", "stretched"],
+    "correct": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the adjective in this sentence:<br> \"The relentless hiker conquered the treacherous mountain trail.\"",
+    "options": ["relentless", "conquered", "treacherous", "both a and c"],
+    "correct": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Which word in the following sentence is an adverb?<br> \"The curious child inquisitively asked endless questions.\"",
+    "options": ["curious", "inquisitively", "endless", "asked"],
+    "correct": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the adjective in this sentence:<br> \"The rhythmic waves gently lapped against the sandy shore.\"",
+    "options": ["rhythmic", "gently", "lapped", "both a and c"],
+    "correct": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Which word in the following sentence is an adverb?<br> \"The talented musician effortlessly played the complex melody.\"",
+    "options": ["talented", "effortlessly", "complex", "both a and c"],
+    "correct": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the adjective in this sentence:<br> \"The vibrant sunset painted the sky with brilliant hues.\"",
+    "options": ["vibrant", "brilliant", "hues", "both a and b"],
+    "correct": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Which word in the following sentence is an adverb?<br> \"The graceful dancer graciously accepted the thunderous applause.\"",
+    "options": ["graceful", "graciously", "accepted", "both a and b"],
+    "correct": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the adjective in this sentence:<br> \"The fragrant flowers bloomed in the meticulously tended garden.\"",
+    "options": ["fragrant", "bloomed", "garden", "tended"],
+    "correct": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Which word in the following sentence is an adverb? <br>\"The fearless explorer boldly ventured into the unexplored wilderness.\"",
+    "options": ["fearless", "boldly", "ventured", "unexplored"],
+    "correct": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Identify the adjective in this sentence:<br> \"The majestic eagle soared gracefully across the cloudless sky.\"",
+    "options": ["majestic", "cloudless", "gracefully", "both a and b"],
+    "correct": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Which word in the following sentence is an adverb?<br> \"The patient gardener carefully tended the thriving garden.\"",
+    "options": ["patient", "carefully", "tended", "thriving"],
+    "correct": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the adjective in this sentence:<br> \"The serene lake reflected the towering, snow-capped mountains.\"",
+    "options": ["serene", "towering", "snow-capped", "all of the above"],
+    "correct": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "In the sentence, \"The swiftly flowing river carved a winding path through the rugged terrain,\" which word is an adverb?",
+    "options": ["swiftly", "flowing", "winding", "rugged"],
+    "correct": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word in the following sentence is an adverb? <br>\"The tireless athlete tirelessly pursued her ambitious goals.\"",
+    "options": ["tireless", "tirelessly", "pursued", "ambitious"],
+    "correct": 1
+  }
+]
